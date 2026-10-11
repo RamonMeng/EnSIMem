@@ -1,6 +1,0 @@
-# Tested Python dependencies for the EnSIMem LoCoMo reproduction pipeline.
-# Install PyTorch separately (or use environment.yml) so the appropriate
-# CPU/CUDA build can be selected for the target machine.
-numpy==1.26.4
-sentence-transformers==3.4.1
-tiktoken==0.8.0
