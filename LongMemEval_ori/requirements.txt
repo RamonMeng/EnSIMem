@@ -1,7 +1,0 @@
-# Tested baseline environment for the EnSIMem LongMemEval pipeline.
-# PyTorch is installed separately in environment.yml so users can choose the
-# correct CPU/CUDA build for their machine.
-numpy==1.26.4
-sentence-transformers==3.4.1
-tiktoken==0.8.0
-
